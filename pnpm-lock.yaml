@@ -155,7 +155,7 @@ importers:
         version: 6.2.1(vite@8.3.6(@types/node@26.6.6)(jiti@2.7.0)(yaml@2.9.1))
       '@x18n/cli':
         specifier: ^0.1.13
-        version: 0.1.13(@devframes/agentic@1.2.5)(@typescript-eslint/types@8.72.2)(crossws@0.4.17(srvx@1.0.8))(srvx@1.0.8)(typescript@7.0.2)
+        version: 0.1.15(crossws@0.4.17(srvx@1.0.8))(srvx@1.0.8)(typescript@7.0.2)
       happy-dom:
         specifier: ^21.0.4
         version: 21.0.4
@@ -1037,10 +1037,6 @@ packages:
   '@types/ws@8.18.2':
     resolution: {integrity: sha512-67MQl+fpWKVTT1NYdnmo3U4sc/xPo/zQBncVnI74qmQa0z/b+1g6iYqNmGCPbxO+zz2aklb08a0oHfegiVd0/w==}
 
-  '@typescript-eslint/types@8.72.2':
-    resolution: {integrity: sha512-Xfn37OLZx03+PCU7qWx9DTv2FCRh1E6fk2+wONeNY15HXIwtcwuveaSwVpGAUptkNmPQegRxW5JyRel9T7wrog==}
-    engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
-
   '@typescript/typescript-aix-ppc64@7.0.2':
     resolution: {integrity: sha512-MTKKkWB7p/0E9xi1d1tHtZ5PiLkGEMIq88pK2CubZjOsLtYTLqhgIgi6zepFa+9GHZ6h05NMCkQxGKiPXMxXtQ==}
     engines: {node: '>=16.20.0'}
@@ -1214,23 +1210,23 @@ packages:
   '@vue/shared@3.5.45':
     resolution: {integrity: sha512-ue9fgHmVNPlP7iW3+cxoBX/Cnlw53dHlVSw0JKGY6z1lObg8pHoj928M2nzG4/yVsMZ3NaRZ2s2z61uC16NDwQ==}
 
-  '@x18n/builtins@0.1.13':
-    resolution: {integrity: sha512-I/QC3M9g7AM/UGJ8uiS5mGHH54vkjAqBPRNhhGcMHMokJMnHJwEensJUHmzoxYqVKWyPyzK48EF7IAcIpn9ogA==}
+  '@x18n/builtins@0.1.15':
+    resolution: {integrity: sha512-zYYwipEEPfp3eJwhvlrj1/u11EvkLYPD8qN+6z74mRZGoyHYE6LNEXJUGTeziRhbo87D/mDmkPcL0YQtY33OTA==}
 
-  '@x18n/cli@0.1.13':
-    resolution: {integrity: sha512-hvNLXuwhxnCpl/cPC0wFX8oK4kOnQWldq2XhQNq7O251GDLHXZw/irzIWajKP8bc77pRHjFB8Sadun1QtNezcw==}
+  '@x18n/cli@0.1.15':
+    resolution: {integrity: sha512-l4nZcK5aIxHmQT7GpBdzkogZshSe4tu7EUkEndv4CXk7jhR9qtHyaWrNm8/0EH3rb5dfYFDa+4Ceo3hNGnMN4A==}
     engines: {node: '>=22'}
     hasBin: true
 
-  '@x18n/core@0.1.13':
-    resolution: {integrity: sha512-yR3Tfzb58hGT4plTjEfRyK/VxKCZU4roJ5doQD0aR33SkpYZ5TsRmyOpL8641xWh7ModO5GLwGHX7GbISaF2bQ==}
+  '@x18n/core@0.1.15':
+    resolution: {integrity: sha512-5Fk7faOaiMOodTUMx8nK+ezgxbIny97fQjK4MATWvczW1WiUu1BO+ngSwGbA/tXwGtMQT32v0fCSl/C0Czs87g==}
 
-  '@x18n/node@0.1.13':
-    resolution: {integrity: sha512-CbnhV9tVy33Ku9Md6WPDFAylCyWWLIHxe3wgN2NumU11zxZRlTFtQI5KiGmjV7iVlNiAU/eIt59R9TiVqfcXDA==}
+  '@x18n/node@0.1.15':
+    resolution: {integrity: sha512-DnyZMcSiq1/HV3Rs3N/WctFRBNif/7fEigkbLQyX0T+vqGO1lo+/gQSfTPV6nDB66ZwNbT3+AMF2EG8A3p4eMw==}
     engines: {node: '>=22'}
 
-  '@x18n/ui@0.1.13':
-    resolution: {integrity: sha512-lBWjX4IHS/qvMsPOXi430E3cQ9mw0tsy1XV6Y1Ee1FcJY8RkP3p5eYRrhliGMLwq6PYTH5PI7gdAjE6KBR6qQg==}
+  '@x18n/ui@0.1.15':
+    resolution: {integrity: sha512-ysBrjRsi79yRI2NEn8R7wV65iqIRlGbxgZiJl0ZDhxquJC6Teq3KgBzyrwqvC/JBYRwiBTAEFKbP5Qcn+OX/jA==}
     engines: {node: '>=22'}
 
   '@xmldom/xmldom@0.8.15':
@@ -3046,9 +3042,6 @@ snapshots:
     dependencies:
       '@types/node': 26.6.6
 
-  '@typescript-eslint/types@8.72.2':
-    optional: true
-
   '@typescript/typescript-aix-ppc64@7.0.2':
     optional: true
 
@@ -3166,25 +3159,25 @@ snapshots:
 
   '@vue/shared@3.5.45': {}
 
-  '@x18n/builtins@0.1.13(@typescript-eslint/types@8.72.2)(typescript@7.0.2)':
+  '@x18n/builtins@0.1.15(typescript@7.0.2)':
     dependencies:
       '@vue/compiler-sfc': 3.5.45
-      '@x18n/core': 0.1.13(typescript@7.0.2)
+      '@x18n/core': 0.1.15(typescript@7.0.2)
       json5: 2.2.3
       jsonc-parser: 3.3.1
       oxc-parser: 0.155.0
-      svelte: 5.57.3(@typescript-eslint/types@8.72.2)
+      svelte: 5.57.3
       yaml: 2.9.1
     transitivePeerDependencies:
       - '@typescript-eslint/types'
       - typescript
 
-  '@x18n/cli@0.1.13(@devframes/agentic@1.2.5)(@typescript-eslint/types@8.72.2)(crossws@0.4.17(srvx@1.0.8))(srvx@1.0.8)(typescript@7.0.2)':
+  '@x18n/cli@0.1.15(crossws@0.4.17(srvx@1.0.8))(srvx@1.0.8)(typescript@7.0.2)':
     dependencies:
-      '@x18n/builtins': 0.1.13(@typescript-eslint/types@8.72.2)(typescript@7.0.2)
-      '@x18n/core': 0.1.13(typescript@7.0.2)
-      '@x18n/node': 0.1.13(@typescript-eslint/types@8.72.2)(typescript@7.0.2)
-      '@x18n/ui': 0.1.13(@typescript-eslint/types@8.72.2)(cac@7.1.0)(crossws@0.4.17(srvx@1.0.8))(srvx@1.0.8)(typescript@7.0.2)
+      '@x18n/builtins': 0.1.15(typescript@7.0.2)
+      '@x18n/core': 0.1.15(typescript@7.0.2)
+      '@x18n/node': 0.1.15(typescript@7.0.2)
+      '@x18n/ui': 0.1.15(cac@7.1.0)(crossws@0.4.17(srvx@1.0.8))(srvx@1.0.8)(typescript@7.0.2)
       cac: 7.1.0
       devframe: 1.3.2(@devframes/agentic@1.2.5)(cac@7.1.0)(srvx@1.0.8)
       nostics: 1.3.0
@@ -3197,17 +3190,17 @@ snapshots:
       - srvx
       - typescript
 
-  '@x18n/core@0.1.13(typescript@7.0.2)':
+  '@x18n/core@0.1.15(typescript@7.0.2)':
     dependencies:
       nostics: 1.3.0
       valibot: 1.5.0(typescript@7.0.2)
     transitivePeerDependencies:
       - typescript
 
-  '@x18n/node@0.1.13(@typescript-eslint/types@8.72.2)(typescript@7.0.2)':
+  '@x18n/node@0.1.15(typescript@7.0.2)':
     dependencies:
-      '@x18n/builtins': 0.1.13(@typescript-eslint/types@8.72.2)(typescript@7.0.2)
-      '@x18n/core': 0.1.13(typescript@7.0.2)
+      '@x18n/builtins': 0.1.15(typescript@7.0.2)
+      '@x18n/core': 0.1.15(typescript@7.0.2)
       chokidar: 6.0.0
       ignore: 7.0.14
       jiti: 2.7.0
@@ -3218,12 +3211,12 @@ snapshots:
       - '@typescript-eslint/types'
       - typescript
 
-  '@x18n/ui@0.1.13(@typescript-eslint/types@8.72.2)(cac@7.1.0)(crossws@0.4.17(srvx@1.0.8))(srvx@1.0.8)(typescript@7.0.2)':
+  '@x18n/ui@0.1.15(cac@7.1.0)(crossws@0.4.17(srvx@1.0.8))(srvx@1.0.8)(typescript@7.0.2)':
     dependencies:
       '@devframes/agentic': 1.2.5(crossws@0.4.17(srvx@1.0.8))(devframe@1.3.2)
       '@valibot/to-json-schema': 1.8.0(valibot@1.5.0(typescript@7.0.2))
-      '@x18n/builtins': 0.1.13(@typescript-eslint/types@8.72.2)(typescript@7.0.2)
-      '@x18n/core': 0.1.13(typescript@7.0.2)
+      '@x18n/builtins': 0.1.15(typescript@7.0.2)
+      '@x18n/core': 0.1.15(typescript@7.0.2)
       devframe: 1.3.2(@devframes/agentic@1.2.5)(cac@7.1.0)(srvx@1.0.8)
       valibot: 1.5.0(typescript@7.0.2)
     transitivePeerDependencies:
@@ -3552,11 +3545,9 @@ snapshots:
 
   esm-env@1.2.2: {}
 
-  esrap@2.4.0(@typescript-eslint/types@8.72.2):
+  esrap@2.4.0:
     dependencies:
       '@jridgewell/sourcemap-codec': 1.6.0
-    optionalDependencies:
-      '@typescript-eslint/types': 8.72.2
 
   estree-walker@2.0.2: {}
 
@@ -3971,7 +3962,7 @@ snapshots:
 
   stylis@4.4.0: {}
 
-  svelte@5.57.3(@typescript-eslint/types@8.72.2):
+  svelte@5.57.3:
     dependencies:
       '@jridgewell/remapping': 2.3.5
       '@jridgewell/sourcemap-codec': 1.6.0
@@ -3983,7 +3974,7 @@ snapshots:
       clsx: 2.1.1
       devalue: 5.9.4
       esm-env: 1.2.2
-      esrap: 2.4.0(@typescript-eslint/types@8.72.2)
+      esrap: 2.4.0
       is-reference: 3.0.3
       locate-character: 3.0.0
       magic-string: 0.30.21
