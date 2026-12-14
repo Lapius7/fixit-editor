@@ -83,7 +83,7 @@ export const UPDATE_URL = `${API_BASE}/api/update/latest`;
 // Lapount ログイン(端末間の同期・フィードバックの紐づけ)。anon キーは公開してよい値
 export const LAPOUNT_URL = "https://supabase.lapius7.com";
 export const LAPOUNT_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyb2xlIjoiYW5vbiIsImlzcyI6InN1cGFiYXNlIiwiaWF0IjoxNzg5MTYwNDMwLCJleHAiOjE5NDY4NDA0MzB9.bk3hxt1IXRa2UlACmQ3N1MzacqGnN7Od-gQcRpHe4Qs";
-export const LAPOUNT_CLIENT_ID = "lp_fixit";
+export const LAPOUNT_CLIENT_ID = "lp_pmvX_H8pA2KnDTXDHK6Ru-vx";
 export const SYNC_URL = `${API_BASE}/api/sync`;
 export const MY_FEEDBACK_URL = `${API_BASE}/api/me/feedback`;
 export const LINK_URL = `${API_BASE}/api/me/link`; // ログイン前の利用状況を、この端末の ID からアカウントへ紐づける
