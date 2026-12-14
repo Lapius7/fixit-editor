@@ -8,7 +8,7 @@ import { notify } from "@/shared/notify";
 import { SITE_URL } from "@/shared/config";
 import { ask } from "@/shared/ask";
 
-const ACCOUNT_PAGE = "https://account.lapius7.com/";
+const ACCOUNT_PAGE = "https://id.lapius7.com/";
 // サイトのダッシュボード。サイトの言語は ja/en/ko だけなので、それ以外は英語
 const dashboardUrl = () => { const l = i18next.language.slice(0, 2); return `${SITE_URL}/${["ja", "en", "ko"].includes(l) ? l : "en"}/dashboard`; };
 
